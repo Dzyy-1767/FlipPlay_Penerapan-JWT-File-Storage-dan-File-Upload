@@ -2,7 +2,10 @@ node_modules/
 dist/
 build/
 .cache/
-.env*
+.env
+.env.backup
+.env.production
+.env.local
 .vite/
 vite.config.*.timestamp-*
 *.tsbuildinfo
@@ -12,6 +15,22 @@ logs/
 .claude-replay.*
 .tmp-*
 /.figma/design-context/
+
+# Laravel
+/vendor
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/app/private/*
+!/storage/app/private/.gitignore
+/database/*.sqlite
+/database/*.sqlite-journal
+.phpunit.result.cache
+/.phpunit.cache
 
 # Platform-managed agentplat state, not project source. In the
 # client-initiated single-repo workspace layout (make's `Path: "."` spec) the

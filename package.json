@@ -1,5 +1,5 @@
 {
-  "name": "figma-make-app",
+  "name": "flipplay-laravel",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -9,12 +9,12 @@
     "preview": "vite preview",
     "format": "oxfmt"
   },
-  "dependencies": {},
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "tailwindcss": "^4.0.0",
     "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "laravel-vite-plugin": "^3.2.1",
     "oxfmt": "^0.2.0",
+    "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0",
     "vite": "^8.0.5"
   }
